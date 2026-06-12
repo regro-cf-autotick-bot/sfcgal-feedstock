@@ -12,7 +12,7 @@ source:
 build:
   skip:
     - win
-  number: 1
+  number: 2
   script:
     - export CXXFLAGS="$CXXFLAGS -Wno-template-body"
     - cmake -S . -B build -G Ninja -Wno-dev ${CMAKE_ARGS}
