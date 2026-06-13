@@ -1,5 +1,5 @@
 context:
-  version: "2.2.0"
+  version: "2.3.0"
 
 package:
   name: sfcgal
@@ -7,12 +7,12 @@ package:
 
 source:
   url: https://gitlab.com/sfcgal/SFCGAL/-/archive/v${{ version }}/SFCGAL-v${{ version }}.tar.gz
-  sha256: bb6bb77ddb58523d8c229764de23699f99c1a7011d873419afd2a67df85602a2
+  sha256: 5f6aa1838e5ae31523ebf410cde0240b7a88d7e062b7ffff945e4fae2aaba0fa
 
 build:
   skip:
     - win
-  number: 1
+  number: 0
   script:
     - export CXXFLAGS="$CXXFLAGS -Wno-template-body"
     - cmake -S . -B build -G Ninja -Wno-dev ${CMAKE_ARGS}
